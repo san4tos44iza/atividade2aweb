@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Média Ponderada</title>
+</head>
+<body>
+
+    <h2>Cálculo da Média Ponderada</h2>
+
+    <label>Nota 1:</label>
+    <input type="number" id="nota1"><br><br>
+
+    <label>Nota 2:</label>
+    <input type="number" id="nota2"><br><br>
+
+    <button onclick="calcularMedia()">Calcular Média</button>
+
+    <h3 id="resultado"></h3>
+
+    <script>
+        function calcularMedia() {
+            var n1 = parseFloat(document.getElementById("nota1").value);
+            var n2 = parseFloat(document.getElementById("nota2").value);
+
+            var media = (n1 * 2 + n2 * 3) / 5;
+
+            document.getElementById("resultado").innerText =
+                "A média ponderada é: " + media;
+        }
+    </script>
+
+</body>
+</html>

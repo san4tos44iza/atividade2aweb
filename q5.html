@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Área do Ambiente</title>
+</head>
+<body>
+
+    <h2>Cálculo da Área do Ambiente</h2>
+
+    <label>Largura (m):</label>
+    <input type="number" id="largura"><br><br>
+
+    <label>Profundidade (m):</label>
+    <input type="number" id="profundidade"><br><br>
+
+    <button onclick="calcularArea()">Calcular Área</button>
+
+    <h3 id="resultado"></h3>
+
+    <script>
+        function calcularArea() {
+            var largura = parseFloat(document.getElementById("largura").value);
+            var profundidade = parseFloat(document.getElementById("profundidade").value);
+
+            var area = largura * profundidade;
+
+            var mensagem = "O ambiente possui largura de " + largura +
+                           " e profundidade de " + profundidade +
+                           ", totalizando " + area + " metros quadrados.";
+
+            document.getElementById("resultado").innerText = mensagem;
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Boas-vindas</title>
+</head>
+<body>
+
+    <h2>Mensagem de Boas-vindas</h2>
+
+    <label>Digite seu nome:</label>
+    <input type="text" id="nome"><br><br>
+
+    <button onclick="mostrarMensagem()">Exibir Mensagem</button>
+
+    <h3 id="resultado"></h3>
+
+    <script>
+        function mostrarMensagem() {
+            var nome = document.getElementById("nome").value;
+
+            var mensagem = "Olá " + nome + ", seja bem vindo(a) ao mundo da programação JavaScript";
+
+            document.getElementById("resultado").innerText = mensagem;
+        }
+    </script>
+
+</body>
+</html>

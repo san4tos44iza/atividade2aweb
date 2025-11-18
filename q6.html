@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Último Dígito</title>
+</head>
+<body>
+
+    <h2>Descobrir o Último Dígito</h2>
+
+    <label>Informe um número:</label>
+    <input type="number" id="numero"><br><br>
+
+    <button onclick="mostrarUltimo()">Mostrar Último Dígito</button>
+
+    <h3 id="resultado"></h3>
+
+    <script>
+        function mostrarUltimo() {
+            var numero = parseInt(document.getElementById("numero").value);
+
+            var ultimo = numero % 10;
+
+            document.getElementById("resultado").innerText =
+                "O último dígito é: " + ultimo;
+        }
+    </script>
+
+</body>
+</html>
